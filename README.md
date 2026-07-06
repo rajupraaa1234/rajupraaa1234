@@ -11,7 +11,7 @@
 
 - 🌱 My Bref Introduction : 
 
-    Enthusiastic and results-driven mobile developer with 3 years of hands-on experience in Android, React Native, and Flutter.I specialize in crafting responsive mobile applications and take pride in producing code 
+    Enthusiastic and results-driven mobile developer with 5+ years of hands-on experience in Android, React Native, and Flutter.I specialize in crafting responsive mobile applications and take pride in producing code 
     that is both robust and easily comprehensible.
 
     My passion for coding and problem-solving is evident in my commitment to delivering optimal solutions. I thrive on taking ownership and responsibility for projects, consistently ensuring that the end results meet 
