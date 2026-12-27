@@ -36,7 +36,7 @@
 
 - 📫 How to reach me **rajupraaa1234@gmail.com**
 
-- 💼 portfolio : https://rajupraaa1234.github.io/ReactMyPortfolio/
+- 💼 portfolio : [https://rajupraaa1234.github.io/ReactMyPortfolio/](https://rajupraaa1234.github.io/portfolio/)
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1Hi3t_5Ctav26r2h5YZltDf7wz4Eqzuze/view?usp=share_link](https://drive.google.com/file/d/1Hi3t_5Ctav26r2h5YZltDf7wz4Eqzuze/view?usp=share_link)
 
